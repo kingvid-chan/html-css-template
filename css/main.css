@@ -2,19 +2,65 @@
    Your custom CSS styles
    ========================================================================== */
 
+/* ==========================================================================
+   Todo App Styles
+   ========================================================================== */
 
+.todo-app {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 1em;
+}
 
+.todo-input-row {
+    display: flex;
+    gap: 0.5em;
+}
 
+#todo-input {
+    flex: 1;
+}
 
+#todo-add-btn {
+    white-space: nowrap;
+}
 
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    padding: 0.5em 0;
+    border-bottom: 1px solid #e0e0e0;
+}
 
+.todo-item__text {
+    flex: 1;
+}
+
+.todo-item--completed .todo-item__text {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.todo-item__delete {
+    color: #c00;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.todo-item__delete:hover {
+    color: #900;
+}
 
 /* ==========================================================================
    Your custom CSS styles for smartphones and screens smaller than 480 px
    ========================================================================== */
 
 @media only screen and (max-width: 480px) {
-    /* insert styles here */
+    .todo-app {
+        padding: 0.5em;
+    }
 }
 
 
